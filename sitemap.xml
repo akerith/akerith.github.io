@@ -40,6 +40,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/press/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/press/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/"/>
+  </url>
   <url><loc>https://lsgamesstudio.it/atlantide/</loc>
     <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/atlantide/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/atlantide/"/>
