@@ -76,4 +76,24 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/winter-tower-from-16-december/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/winter-tower-from-16-december/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/come-si-risolve-un-enigma-di-luce/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/come-si-risolve-un-enigma-di-luce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/how-to-solve-a-light-puzzle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/how-to-solve-a-light-puzzle/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/how-to-solve-a-light-puzzle/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/come-si-risolve-un-enigma-di-luce/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/how-to-solve-a-light-puzzle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/how-to-solve-a-light-puzzle/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/diario/whispers-liminara-villaggio-di-confine/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/whispers-liminara-villaggio-di-confine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-liminara-border-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-liminara-border-village/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/whispers-liminara-border-village/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/whispers-liminara-villaggio-di-confine/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-liminara-border-village/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-liminara-border-village/"/>
+  </url>
 </urlset>
