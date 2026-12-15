@@ -106,4 +106,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-liminara-border-village/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-liminara-border-village/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/torre-d-inverno-domani-si-parte/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/torre-d-inverno-domani-si-parte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/winter-tower-everything-is-ready/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/winter-tower-everything-is-ready/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/winter-tower-everything-is-ready/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/torre-d-inverno-domani-si-parte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/winter-tower-everything-is-ready/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/winter-tower-everything-is-ready/"/>
+  </url>
 </urlset>
