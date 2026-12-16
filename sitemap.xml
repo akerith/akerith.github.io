@@ -116,4 +116,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/winter-tower-everything-is-ready/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/winter-tower-everything-is-ready/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/torre-d-inverno-aperta/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/torre-d-inverno-aperta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/winter-tower-is-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/winter-tower-is-open/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/winter-tower-is-open/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/torre-d-inverno-aperta/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/winter-tower-is-open/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/winter-tower-is-open/"/>
+  </url>
 </urlset>
