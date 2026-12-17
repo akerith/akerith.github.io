@@ -126,4 +126,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/winter-tower-is-open/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/winter-tower-is-open/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/origo-sonora-demo-completa/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-demo-completa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-demo-complete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-demo-complete/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/origo-sonora-demo-complete/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-demo-completa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-demo-complete/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-demo-complete/"/>
+  </url>
 </urlset>
