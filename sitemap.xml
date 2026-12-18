@@ -136,4 +136,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-demo-complete/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-demo-complete/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/whispers-gdd-completo/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/whispers-gdd-completo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-complete-gdd/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-complete-gdd/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/whispers-complete-gdd/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/whispers-gdd-completo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-complete-gdd/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-complete-gdd/"/>
+  </url>
 </urlset>
