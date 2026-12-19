@@ -146,4 +146,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-complete-gdd/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-complete-gdd/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/whispers-documento-unico-v6/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/whispers-documento-unico-v6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-single-document-v6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-single-document-v6/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/whispers-single-document-v6/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/whispers-documento-unico-v6/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/whispers-single-document-v6/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/whispers-single-document-v6/"/>
+  </url>
 </urlset>
