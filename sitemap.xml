@@ -166,4 +166,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-anisora-wins-the-cinematics-test/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-anisora-wins-the-cinematics-test/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/origo-sonora-bot-discord-e-tre-sistemi/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-bot-discord-e-tre-sistemi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-discord-bot-three-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-discord-bot-three-systems/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/origo-sonora-discord-bot-three-systems/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-bot-discord-e-tre-sistemi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-discord-bot-three-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-discord-bot-three-systems/"/>
+  </url>
 </urlset>
