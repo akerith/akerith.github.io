@@ -176,4 +176,34 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-discord-bot-three-systems/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-discord-bot-three-systems/"/>
   </url>
+  <url><loc>https://lsgamesstudio.it/diario/origo-sonora-compagni-al-seguito-tempio/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-compagni-al-seguito-tempio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-companions-follow-temple/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-companions-follow-temple/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/origo-sonora-companions-follow-temple/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-compagni-al-seguito-tempio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-companions-follow-temple/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-companions-follow-temple/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/diario/origo-sonora-otto-sistemi/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-otto-sistemi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-eight-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-eight-systems/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/origo-sonora-eight-systems/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-otto-sistemi/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-eight-systems/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-eight-systems/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/diario/origo-sonora-cure-fuori-battaglia-esperienza/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-cure-fuori-battaglia-esperienza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-healing-out-of-battle-experience/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-healing-out-of-battle-experience/"/>
+  </url>
+  <url><loc>https://lsgamesstudio.it/en/diary/origo-sonora-healing-out-of-battle-experience/</loc>
+    <xhtml:link rel="alternate" hreflang="it" href="https://lsgamesstudio.it/diario/origo-sonora-cure-fuori-battaglia-esperienza/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lsgamesstudio.it/en/diary/origo-sonora-healing-out-of-battle-experience/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lsgamesstudio.it/en/diary/origo-sonora-healing-out-of-battle-experience/"/>
+  </url>
 </urlset>
